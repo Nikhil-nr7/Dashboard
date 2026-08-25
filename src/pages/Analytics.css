@@ -1,0 +1,12 @@
+.analytics-summary-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+}
+
+@media (max-width: 1199px) {
+  .grid-kpi {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
